@@ -1,0 +1,18 @@
+[project]
+name = "rps-hand-detector"
+version = "0.1.0"
+description = "Rock Paper Scissors with webcam hand detection and trainable CNN"
+requires-python = "==3.10.*"
+dependencies = [
+    "opencv-python>=4.8.0",
+    "mediapipe==0.10.14",
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "numpy>=1.24.0,<2.0.0",
+    "pillow>=10.0.0",
+]
+
+# Run scripts:
+#   uv run capture.py   — capture training images from webcam
+#   uv run train.py     — train the CNN on captured images
+#   uv run game.py      — play the game
